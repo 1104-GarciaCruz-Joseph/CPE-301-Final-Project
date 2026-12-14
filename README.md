@@ -60,6 +60,6 @@ The project uses direct register-level programming for GPIO, ADC, timers, PWM, U
 
 ## Demonstration Video
 
-[Insert Video Link]
+https://drive.google.com/file/d/1jv5J5844b9wFCTNLRdix2kjkExkyWY6U/view?usp=sharing
 
 The demonstration video shows the system operating and explains its functionality, including its four states, sensor readings, fan control, and user controls.
