@@ -47,8 +47,8 @@ The project uses direct register-level programming for GPIO, ADC, timers, PWM, U
 ## Repository Contents
 
 - `README.md` – Project overview, features, components, and team information.
-- `TemperatureControlledFan.ino` – Complete Arduino source code.
-- `Project_Report.pdf` – Final project report, including the circuit schematic, state diagram, full circuit image, operating-state images, and Serial Monitor screenshots.
+- `CPE301FinalProject_Registers.ino` – Complete Arduino source code.
+- `CPE Final Project Part 3.pdf` – Final project report, including the circuit schematic, state diagram, full circuit image, operating-state images, and Serial Monitor screenshots.
 - Demonstration video – Link to the narrated system demonstration (included in the README).
 
 ## Team Information
